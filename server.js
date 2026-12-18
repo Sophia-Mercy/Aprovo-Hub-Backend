@@ -14,7 +14,7 @@ app.use(
     origin: [
       'http://127.0.0.1:5500',
       'http://localhost:5500',
-      // Add your live frontend URL here once deployed, e.g. 'https://aprovo-hub.vercel.app'
+      'https://aprovo-hub-frontend.vercel.app',
     ],
     credentials: true,
   })
